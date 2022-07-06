@@ -52,9 +52,22 @@
 |  Column Name  | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | INT  | not null, primary key  |
-| user_id | INT | not null, foreign key |
+| admin_id | INT | not null, foreign key |
 | server_name | TEXT | not null |
 | createdAt  | DATE  | not null  |
 
-* `user_id` references `Users`
-* `` references ` `
+* `admin_id` references `Users`
+
+## members
+|  Column Name  | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+| id  | INT  | not null, primary key  |
+| user_id | INT | not null, foreign key |
+| server_id | INT | not null, foreign key |
+| createdAt  | DATE  | not null  |
+| updatedAt  | DATE  | not null  |
+
+* `server_id` references `servers`
+* `admin_id` references `users`
+
+
