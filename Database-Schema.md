@@ -23,7 +23,22 @@
 * `user_id` references `Users`
 * `friend_id` references `Users`
 
-## messages
+## direct messages
+|  Column Name  | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+| id  | INT  | not null, primary key  |
+| user_id | INT | not null, foreign key |
+| content | TEXT | not null |
+| sender_id | INT | not null, foreign key |
+| recipient_id | INT | not null, foreign key |
+| createdAt  | DATE  | not null  |
+| updatedAt  | DATE  | not null  |
+
+* `sender_id` references `users`
+* `recipient_id` references `users`
+
+
+## channel message
 |  Column Name  | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | INT  | not null, primary key  |
